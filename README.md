@@ -1,2 +1,2 @@
-# -
-منصة رقمية للتمكين التعليمي والإداري، توفر أدوات ذكية وتطبيقات تفاعلية لدعم التعليم وتطوير الأداء وتعزيز التحول الرقمي.
+athar-digital-platform
+Athar is a digital platform providing smart tools and interactive applications to support education, enhance performance, and promote digital transformation.
